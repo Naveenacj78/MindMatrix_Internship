@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">ಶಾಲೆ-ನಮ್ಮ ಹೆಮ್ಮೆ</string>
+    <string name="tagline">ನಮ್ಮ ಶಾಲೆ, ನಮ್ಮ ಹೆಮ್ಮೆ</string>
+    <string name="welcome_back">ಮರಳಿ ಸ್ವಾಗತ!</string>
+    <string name="login">ಲಾಗಿನ್</string>
+    <string name="register">ನೋಂದಾಯಿಸಿ</string>
+    <string name="email">ಇಮೇಲ್</string>
+    <string name="password">ಪಾಸ್ವರ್ಡ್</string>
+    <string name="dont_have_account">ಖಾತೆ ಇಲ್ಲವೇ? ನೋಂದಾಯಿಸಿ</string>
+    <string name="namaskara">ನಮಸ್ಕಾರ!</string>
+    <string name="good_morning">ಶುಭೋದಯ</string>
+    <string name="daily_meal">ದೈನಂದಿನ ಊಟದ ಅಪ್‌ಡೇಟ್</string>
+    <string name="facility_tour">ಸೌಲಭ್ಯಗಳ ಪ್ರವಾಸ</string>
+    <string name="student_stars">ವಿದ್ಯಾರ್ಥಿ ಸಾಧಕರು</string>
+    <string name="announcements">ಘೋಷಣೆಗಳು</string>
+    <string name="feedback_box">ಅಭಿಪ್ರಾಯ ಪೆಟ್ಟಿಗೆ</string>
+    <string name="profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="submit_feedback">ಅಭಿಪ್ರಾಯ ಸಲ್ಲಿಸಿ</string>
+    <string name="anonymous">ಅನಾಮಧೇಯವಾಗಿ ಸಲ್ಲಿಸಿ</string>
+    <string name="category">ವರ್ಗವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="feedback_hint">ನಿಮ್ಮ ಅಭಿಪ್ರಾಯ / ಸಲಹೆ</string>
+    <string name="logout">ಲಾಗ್ ಔಟ್</string>
+    <string name="home">ಮುಖಪುಟ</string>
+    <string name="gallery">ಗ್ಯಾಲರಿ</string>
+    <string name="updates">ನವೀಕರಣಗಳು</string>
+</resources>
